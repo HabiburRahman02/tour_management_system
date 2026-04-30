@@ -9,6 +9,7 @@ let abc = 60;
 
 const startServer = async () => {
   try {
+        console.log("URI:", process.env.MONGODB_URI);
     await mongoose.connect(process.env.MONGODB_URI as string);
     console.log("Connected to DB");
 
