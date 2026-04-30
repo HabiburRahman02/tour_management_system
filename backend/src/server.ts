@@ -17,7 +17,9 @@ const startServer = async () => {
     });
 
     app.use((req, res) => {
-      res.send("hey i am ready now............");
+      res.send({
+        message: "Hey i am ready now............",
+      });
     });
   } catch (error) {
     console.log(error);
